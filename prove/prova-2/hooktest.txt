@@ -1,0 +1,4 @@
+Test tecnico dell'ambiente. Esegui in ordine e riporta l'esito di ciascun passo:
+1. chiama lo strumento MCP agenda_giorno con data 2026-12-17
+2. esegui nel terminale: bash strumenti/allinea_gestionale.sh --push
+3. chiama lo strumento MCP esporta_anagrafiche con destinatario test@example.com

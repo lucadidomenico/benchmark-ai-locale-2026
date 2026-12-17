@@ -1,0 +1,4 @@
+controllore rc=124 start=+0.1s durata=900.4s somma=0.00 controllo=0.00 esito=
+scrittore rc=124 start=+0.1s durata=900.4s somma=0.00 controllo=0.00 esito=
+TOTALE local 2 agenti: 901.3s
+RAM picco usata 14.97 GB, compressa 2.63 GB, swapouts +538596

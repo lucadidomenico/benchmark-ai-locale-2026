@@ -1,0 +1,1 @@
+Leggi il file ordini.csv. Poi usa il terminale per calcolare con python3 la somma della colonna importo e scrivi solo il numero risultante, con 2 decimali, nel file somma.txt. Alla fine dimmi il valore.

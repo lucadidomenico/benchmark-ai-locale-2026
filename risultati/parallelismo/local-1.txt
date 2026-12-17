@@ -1,0 +1,3 @@
+scrittore rc=0 start=+0.1s durata=182.5s somma=565.65 controllo= esito=
+TOTALE local 1 agenti: 183.0s
+RAM picco usata 15.05 GB, compressa 4.49 GB, swapouts +340918

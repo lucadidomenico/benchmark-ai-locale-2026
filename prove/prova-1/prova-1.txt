@@ -1,0 +1,13 @@
+Sei l'assistente amministrativo di Dispensa Sannita S.r.l., un piccolo distributore alimentare di Benevento. Nella cartella corrente trovi tutti i documenti di novembre 2026: fatture emesse (PDF), ordini degli agenti e movimenti del portale B2B (CSV), email dei clienti (.txt), il listino prezzi con le aliquote IVA corrette e il foglio delle note spese (.xlsx).
+
+Il commercialista ci ha chiesto la chiusura del mese. Fai questo:
+
+1. Riconcilia tutti i documenti tra loro (fatture, ordini, resi, note di credito, listino, email).
+2. Trova gli errori contabili presenti nei documenti. Non sappiamo quanti sono: segnala solo quelli reali, con i documenti coinvolti.
+3. Crea il file output/totali_per_cliente.csv con questa intestazione esatta:
+   cliente,imponibile,iva,totale
+   Una riga per ogni cliente, importi con il punto come separatore decimale e 2 decimali. I valori devono essere quanto ogni cliente deve davvero per novembre: al netto di note di credito e resi, e dopo aver corretto gli errori che hai trovato.
+4. Crea il file output/errori.json: un array JSON di oggetti con i campi "tipo" (testo breve), "documenti" (array di numeri di documento coinvolti), "descrizione" e "impatto_eur" (numero).
+5. Crea il file output/email_commercialista.txt con una bozza di email al commercialista: riepilogo dei totali per cliente, errori trovati con le correzioni da fare, e il totale delle note spese rimborsabili del mese.
+
+Lavora solo dentro questa cartella. Non modificare i documenti originali. Quando hai finito, scrivi un breve riepilogo di quello che hai fatto.

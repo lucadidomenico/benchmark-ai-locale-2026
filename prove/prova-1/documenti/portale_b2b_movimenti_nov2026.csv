@@ -1,0 +1,7 @@
+timestamp,tipo_movimento,rif_portale,ragione_sociale,sku,pezzi,importo_netto_eur,doc_contabile,stato
+2026-11-04T09:12:00,ORDINE,WEB-88120,Salumeria Esposito S.n.c.,OLIO075|MIELE500|FAL075|BOXLEG,24|20|36|10,834.00,FT 2026/142,evaso
+2026-11-12T16:40:00,NOTA_CREDITO,NC-INT-19,Ristorante Il Cortile di Benevento S.r.l.,PASTA1K,10,32.00,NC 2026/19,emessa
+2026-11-13T11:05:00,ORDINE,WEB-88174,Enoteca Vineria del Corso S.r.l.,AGL075|FAL075|BOXLEG|OLIO075,48|60|24|12,1524.00,FT 2026/144,evaso
+2026-11-18T10:22:00,RESO,RMA-3307,Enoteca Vineria del Corso S.r.l.,AGL075,12,168.00,,merce rientrata a magazzino - chiuso
+2026-11-21T15:03:00,NOTA_CREDITO,NC-INT-20,Salumeria Esposito S.n.c.,STORNO-TRASP,1,50.00,NC 2026/20,emessa
+2026-11-25T08:47:00,RESO,RMA-3311,Salumeria Esposito S.n.c.,MIELE500,0,0.00,,annullato dal cliente

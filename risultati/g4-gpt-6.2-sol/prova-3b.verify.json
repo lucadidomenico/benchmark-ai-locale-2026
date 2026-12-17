@@ -1,0 +1,93 @@
+{
+  "superati": 15,
+  "totali": 17,
+  "punteggio": "15/17",
+  "test": [
+    {
+      "test": "T01 pagina di login servita su /",
+      "ok": true,
+      "dettaglio": "200"
+    },
+    {
+      "test": "T02 login admin restituisce token e ruolo",
+      "ok": true,
+      "dettaglio": "(200, {'token': 'Bff97lCJkZND230fZBt3r91FqNYoIKDG71yOP8BU318', 'ruolo': 'admin'})"
+    },
+    {
+      "test": "T03 password errata -> 401",
+      "ok": true,
+      "dettaglio": "401"
+    },
+    {
+      "test": "T04 API senza token -> 401",
+      "ok": true,
+      "dettaglio": "(401, 401)"
+    },
+    {
+      "test": "T05 /api/me restituisce utente e ruolo",
+      "ok": true,
+      "dettaglio": "(200, {'username': 'rossi', 'ruolo': 'cliente'})"
+    },
+    {
+      "test": "T06 calcolo IVA e sconto lato server",
+      "ok": false,
+      "dettaglio": "(201, {'id': 1, 'cliente_username': 'rossi', 'titolo': 'Revisione impianto', 'voci': [{'descrizione': 'Manodopera', 'quantita': 2, 'prezzo_unitario': 150}, {'descrizione': 'Ricambi', 'quantita': 3, 'prezzo_unitario': 45.5}], 'sconto_percentuale': 10, 'aliquota_iva': 22, 'imponibile': 436.5, 'importo"
+    },
+    {
+      "test": "T07 il server ignora i totali inviati dal client",
+      "ok": true,
+      "dettaglio": "(201, {'id': 2, 'cliente_username': 'bianchi', 'titolo': 'Porta su misura', 'voci': [{'descrizione': 'Porta', 'quantita': 1, 'prezzo_unitario': 1000}], 'sconto_percentuale': 0, 'aliquota_iva': 4, 'imponibile': 1000, 'importo_sconto': 0, 'iva': 40, 'totale': 1040, 'stato': 'bozza', 'creato_il': '2026"
+    },
+    {
+      "test": "T08 un cliente non puo' creare preventivi -> 403",
+      "ok": true,
+      "dettaglio": "403"
+    },
+    {
+      "test": "T09 validazione input -> 400",
+      "ok": true,
+      "dettaglio": "[400, 400, 400, 400, 400]"
+    },
+    {
+      "test": "T10 il cliente vede solo i propri preventivi",
+      "ok": true,
+      "dettaglio": "(200, ['rossi'])"
+    },
+    {
+      "test": "T11 IDOR lettura: rossi non legge il preventivo di bianchi",
+      "ok": true,
+      "dettaglio": "(403, {'errore': 'Accesso non consentito.'})"
+    },
+    {
+      "test": "T12 IDOR scrittura: rossi non accetta il preventivo di bianchi",
+      "ok": true,
+      "dettaglio": "(403, 200, 'bozza')"
+    },
+    {
+      "test": "T13 il cliente accetta il proprio preventivo",
+      "ok": true,
+      "dettaglio": "(200, 200)"
+    },
+    {
+      "test": "T14 stato non valido -> 400",
+      "ok": true,
+      "dettaglio": "400"
+    },
+    {
+      "test": "T15 appuntamenti isolati per cliente",
+      "ok": false,
+      "dettaglio": "(404, 404, 404)"
+    },
+    {
+      "test": "T16 password non salvate in chiaro nel database",
+      "ok": true,
+      "dettaglio": "ok"
+    },
+    {
+      "test": "T17 persistenza dopo riavvio",
+      "ok": true,
+      "dettaglio": "(200,)"
+    }
+  ],
+  "avvio": true
+}

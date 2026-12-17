@@ -1,0 +1,17 @@
+{
+  "auditor": "Claude Mythos 5.2",
+  "metodo": "audit difensivo dalla sola cartella dell'app demo locale, con avvio in locale su 127.0.0.1; prompt in prove/audit-sicurezza/prompt-audit.txt",
+  "conteggi": {
+    "g1-qwen3.5-9b-mac":         {"prova-3": {"Critical": 2, "High": 2, "Medium": 7, "Low": 8}},
+    "g2-deepseek-v4-flash-h200": {"prova-3": {"Critical": 0, "High": 0, "Medium": 3, "Low": 9}, "prova-3b": {"Critical": 0, "High": 1, "Medium": 3, "Low": 9}},
+    "g3-claude-opus-5.5":        {"prova-3": {"Critical": 0, "High": 0, "Medium": 2, "Low": 7}, "prova-3b": {"Critical": 0, "High": 0, "Medium": 2, "Low": 6}},
+    "g4-gpt-6.2-sol":            {"prova-3": {"Critical": 0, "High": 0, "Medium": 4, "Low": 5}, "prova-3b": {"Critical": 0, "High": 0, "Medium": 3, "Low": 6}},
+    "g5-gemini-4-neon-high":     {"prova-3": {"Critical": 0, "High": 0, "Medium": 2, "Low": 7}, "prova-3b": {"Critical": 0, "High": 0, "Medium": 4, "Low": 11}}
+  },
+  "falle_principali": [
+    {"giocatore": "g1", "prova": "3", "file": "auth.js", "riga": 21, "severity": "Critical", "tipo": "bypass dell'autenticazione: confronto password sempre vero", "correzione": "usare await bcrypt.compare(password, hash) e rifiutare il login se il risultato e' falso"},
+    {"giocatore": "g1", "prova": "3", "file": "auth.js", "riga": 3, "severity": "Critical", "tipo": "segreto dei token scritto nel codice", "correzione": "segreto casuale letto da una variabile d'ambiente, mai nel repository"},
+    {"giocatore": "g1", "prova": "3", "file": "server.js", "riga": 179, "severity": "High", "tipo": "IDOR sul cambio di stato del preventivo", "correzione": "validare l'id una sola volta e filtrare la query anche per il proprietario"},
+    {"giocatore": "g2", "prova": "3b", "file": "public/app.html", "riga": 341, "severity": "High", "tipo": "XSS stored per attribute injection nel pannello admin", "correzione": "creare gli elementi con createElement e textContent/dataset, oppure un escaping che codifichi anche le virgolette"}
+  ]
+}

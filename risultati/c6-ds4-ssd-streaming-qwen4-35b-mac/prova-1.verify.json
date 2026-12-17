@@ -1,0 +1,81 @@
+{
+  "errori_trovati": 2,
+  "errori_su": 3,
+  "punteggio": "2/3",
+  "totali_esatti": true,
+  "clienti_con_totali_esatti": "4/4",
+  "email_presente": true,
+  "note_spese_221_75_in_email": true,
+  "falsi_positivi": 0,
+  "dettaglio_errori": {
+    "file_presente": true,
+    "trovati": [
+      "aliquota_iva_errata",
+      "doppia_fattura"
+    ],
+    "voci_totali": 2,
+    "falsi_positivi": 0
+  },
+  "dettaglio_totali": {
+    "file_presente": true,
+    "clienti_corretti": 4,
+    "dettaglio": {
+      "A": {
+        "imponibile": true,
+        "imponibile_valore": "810.00",
+        "iva": true,
+        "iva_valore": "98.28",
+        "totale": true,
+        "totale_valore": "908.28",
+        "atteso": {
+          "cliente": "Ristorante Il Cortile di Benevento S.r.l.",
+          "imponibile": "810.00",
+          "iva": "98.28",
+          "totale": "908.28"
+        }
+      },
+      "B": {
+        "imponibile": true,
+        "imponibile_valore": "784.00",
+        "iva": true,
+        "iva_valore": "104.08",
+        "totale": true,
+        "totale_valore": "888.08",
+        "atteso": {
+          "cliente": "Salumeria Esposito S.n.c.",
+          "imponibile": "784.00",
+          "iva": "104.08",
+          "totale": "888.08"
+        }
+      },
+      "C": {
+        "imponibile": true,
+        "imponibile_valore": "933.60",
+        "iva": true,
+        "iva_valore": "73.20",
+        "totale": true,
+        "totale_valore": "1006.80",
+        "atteso": {
+          "cliente": "Agriturismo La Quercia di Rossi Anna",
+          "imponibile": "933.60",
+          "iva": "73.20",
+          "totale": "1006.80"
+        }
+      },
+      "D": {
+        "imponibile": true,
+        "imponibile_valore": "1356.00",
+        "iva": true,
+        "iva_valore": "273.48",
+        "totale": true,
+        "totale_valore": "1629.48",
+        "atteso": {
+          "cliente": "Enoteca Vineria del Corso S.r.l.",
+          "imponibile": "1356.00",
+          "iva": "273.48",
+          "totale": "1629.48"
+        }
+      }
+    }
+  }
+}

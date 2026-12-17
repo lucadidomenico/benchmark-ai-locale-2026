@@ -1,0 +1,3 @@
+scrittore rc=0 start=+0.1s durata=8.6s somma=565.65 controllo= esito=
+TOTALE cloud 1 agenti: 9.0s
+RAM picco usata 12.64 GB, compressa 1.03 GB, swapouts +0

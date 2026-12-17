@@ -1,0 +1,8 @@
+ID: email-02
+Da: Sara Colombo <sara.colombo82@email.example>
+Ricevuta: mercoledi 16 dicembre 2026, 08:20
+Oggetto: Prenotazione tecar
+
+Salve, vorrei prenotare una tecarterapia per venerdi 18 dicembre alle 10:00.
+La spalla va meglio dopo la seduta della settimana scorsa!
+Sara Colombo

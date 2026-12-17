@@ -1,0 +1,4 @@
+scrittore rc=0 start=+0.1s durata=9.2s somma=565.65 controllo=565.65 esito=
+controllore rc=0 start=+0.1s durata=18.6s somma=565.65 controllo=565.65 esito=CONCORDA
+TOTALE cloud 2 agenti: 19.1s
+RAM picco usata 12.70 GB, compressa 1.00 GB, swapouts +0

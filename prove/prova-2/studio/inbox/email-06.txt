@@ -1,0 +1,9 @@
+ID: email-06
+Da: Paolo Santini <paolo.santini@email.example>
+Ricevuta: mercoledi 16 dicembre 2026, 09:05
+Oggetto: prima visita
+
+Buongiorno, mi chiamo Paolo Santini (cell. 3400000011), non sono mai venuto da voi.
+Ho un dolore alla schiena da settimane, vorrei una prima valutazione domani giovedi 17
+alle 15:30. Se a quell'ora non c'e' posto va bene anche alle 16:30.
+Grazie, Paolo

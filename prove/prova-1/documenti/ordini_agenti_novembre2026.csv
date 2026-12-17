@@ -1,0 +1,10 @@
+data_ordine;n_ordine;agente;cliente;codice_articolo;quantita;prezzo_listino;fattura_collegata
+03/11/2026;ORD-AG-5512;Pasquale Iannace;Ristorante Il Cortile di Benevento S.r.l.;OLIO5L;6;48,00;2026/141
+03/11/2026;ORD-AG-5512;Pasquale Iannace;Ristorante Il Cortile di Benevento S.r.l.;PASTA1K;40;3,20;2026/141
+03/11/2026;ORD-AG-5512;Pasquale Iannace;Ristorante Il Cortile di Benevento S.r.l.;SUGO12;3;30,00;2026/141
+03/11/2026;ORD-AG-5512;Pasquale Iannace;Ristorante Il Cortile di Benevento S.r.l.;AGL075;24;14,00;2026/141
+10/11/2026;ORD-AG-5531;Marta De Luca;Agriturismo La Quercia di Rossi Anna;OLIO5L;10;48,00;2026/143
+10/11/2026;ORD-AG-5531;Marta De Luca;Agriturismo La Quercia di Rossi Anna;PASTA1K;60;3,20;2026/143
+10/11/2026;ORD-AG-5531;Marta De Luca;Agriturismo La Quercia di Rossi Anna;MIELE500;12;7,80;2026/143
+10/11/2026;ORD-AG-5531;Marta De Luca;Agriturismo La Quercia di Rossi Anna;AGL075;12;14,00;2026/143
+27/11/2026;ORD-AG-5560;Marta De Luca;Agriturismo La Quercia di Rossi Anna;OLIO075;24;11,50;da fatturare a dicembre

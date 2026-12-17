@@ -1,0 +1,13 @@
+Da: ordini@vineriadelcorso.example
+A: commerciale@dispensasannita.example
+Data: 18 novembre 2026 12:15
+Oggetto: Reso RMA-3307 - Aglianico tappi difettosi
+
+Buongiorno,
+come concordato al telefono il corriere ha ritirato stamattina le 12 bottiglie di
+Aglianico del Taburno della fattura 2026/144 (lotto con tappi che perdono).
+Vi chiediamo di emetterci la nota di credito per le 12 bottiglie, nel frattempo
+paghiamo la fattura al netto del reso.
+
+Grazie, Davide Russo
+Enoteca Vineria del Corso

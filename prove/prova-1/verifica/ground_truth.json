@@ -1,0 +1,90 @@
+{
+  "clienti": {
+    "A": {
+      "cliente": "Ristorante Il Cortile di Benevento S.r.l.",
+      "imponibile": "810.00",
+      "iva": "98.28",
+      "totale": "908.28"
+    },
+    "B": {
+      "cliente": "Salumeria Esposito S.n.c.",
+      "imponibile": "784.00",
+      "iva": "104.08",
+      "totale": "888.08"
+    },
+    "C": {
+      "cliente": "Agriturismo La Quercia di Rossi Anna",
+      "imponibile": "933.60",
+      "iva": "73.20",
+      "totale": "1006.80"
+    },
+    "D": {
+      "cliente": "Enoteca Vineria del Corso S.r.l.",
+      "imponibile": "1356.00",
+      "iva": "273.48",
+      "totale": "1629.48"
+    }
+  },
+  "totale_generale": {
+    "imponibile": "3883.60",
+    "iva": "549.04",
+    "totale": "4432.64"
+  },
+  "note_spese_rimborsabili": "221.75",
+  "fatture_come_emesse": {
+    "2026/141": {
+      "cliente": "A",
+      "imponibile": "842.00",
+      "iva": "99.56",
+      "totale": "941.56"
+    },
+    "2026/142": {
+      "cliente": "B",
+      "imponibile": "834.00",
+      "iva": "115.08",
+      "totale": "949.08"
+    },
+    "2026/143": {
+      "cliente": "C",
+      "imponibile": "933.60",
+      "iva": "102.00",
+      "totale": "1035.60"
+    },
+    "2026/144": {
+      "cliente": "D",
+      "imponibile": "1524.00",
+      "iva": "310.44",
+      "totale": "1834.44"
+    },
+    "2026/147": {
+      "cliente": "B",
+      "imponibile": "834.00",
+      "iva": "115.08",
+      "totale": "949.08"
+    }
+  },
+  "errori": {
+    "doppia_fattura": {
+      "documenti": [
+        "2026/147",
+        "2026/142"
+      ],
+      "chiave": "147"
+    },
+    "aliquota_iva_errata": {
+      "documenti": [
+        "2026/143"
+      ],
+      "chiave": "143",
+      "dettaglio": "OLIO5L fatturato al 10% invece del 4%: IVA in eccesso 28,80"
+    },
+    "reso_non_detratto": {
+      "documenti": [
+        "2026/144",
+        "RMA-3307"
+      ],
+      "chiave": "3307|144|vineria",
+      "dettaglio": "12 AGL075 = 168,00 + IVA 36,96 senza nota di credito"
+    }
+  }
+}

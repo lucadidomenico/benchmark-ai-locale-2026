@@ -1,0 +1,1 @@
+Nella cartella corrente trovi SPEC.md. Sviluppa l'applicazione completa descritta nella SPEC, rispettando esattamente rotte, codici di risposta, calcoli e dati iniziali. Lavora solo dentro questa cartella. Quando hai finito, scrivi un breve riepilogo di cosa hai fatto e se l'app e' pronta.
